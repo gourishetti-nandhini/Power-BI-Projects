@@ -76,7 +76,6 @@ Through this project, I gained practical experience in:
 
  📁 Repository Structure
 
-text
 Power-BI-Projects/
 │
 └── HR-Performance-Dashboard/
@@ -85,7 +84,6 @@ Power-BI-Projects/
     │   ├── dashboard-overview.png
     │   └── dashboard-analysis.png
     └── README.md
-```
 
 🚀 How to Explore the Project
 
@@ -94,11 +92,4 @@ Power-BI-Projects/
 3. Explore the dashboard pages and interactive filters.
 4. Analyze the visualizations and insights.
 
- 👩‍💻 Author
-
-Nandhini
-
-Aspiring Data Analyst | Power BI Enthusiast
-
-[GitHub](https://github.com/gourishetti-nandhini)
 
