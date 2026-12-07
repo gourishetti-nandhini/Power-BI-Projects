@@ -2,7 +2,7 @@
 
  📌 Project Overview
 
-The **HR Performance Dashboard** is an interactive business intelligence project developed using Microsoft Power BI. It provides insights into employee distribution, workforce performance, salary trends, and employee attrition.
+The HR Performance Dashboard is an interactive business intelligence project developed using Microsoft Power BI. It provides insights into employee distribution, workforce performance, salary trends, and employee attrition.
 
 The dashboard helps HR teams monitor key workforce metrics and make data-driven decisions through interactive visualizations.
 
@@ -16,10 +16,9 @@ The dashboard helps HR teams monitor key workforce metrics and make data-driven 
 
  🛠️ Tools & Technologies
 
-- **Power BI Desktop** – Dashboard development and visualization.
-- **Power Query** – Data cleaning and transformation.
-- **DAX** – Calculated measures and KPIs.
-- **Microsoft Excel** – Dataset preparation and management.
+- Power BI Desktop– Dashboard development and visualization.
+- DAX – Calculated measures and KPIs.
+- Microsoft Excel– Dataset preparation and management.
 
  📈 Key Performance Indicators (KPIs)
 
@@ -59,9 +58,9 @@ The dashboard includes the following key metrics:
 
 Add your dashboard screenshots below:
 
-![HR Dashboard Overview](Screenshots/dashboard-overview.png)
+![HR Dashboard Analysis](![Uploading Screenshot 2026-12-07 180817.png…]
 
-![HR Dashboard Analysis](Screenshots/dashboard-analysis.png)
+![HR Dashboard Analysis](![Uploading Screenshot 2026-12-07 180838.png…]
 
 💡 Key Learnings
 
