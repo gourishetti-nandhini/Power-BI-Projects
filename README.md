@@ -94,11 +94,6 @@ Power-BI-Projects/
 3. Explore the dashboard pages and interactive filters.
 4. Analyze the visualizations and insights.
 
- 👩‍💻 Author
 
-Nandhini
 
-Aspiring Data Analyst | Power BI Enthusiast
-
-[GitHub](https://github.com/gourishetti-nandhini)
 
